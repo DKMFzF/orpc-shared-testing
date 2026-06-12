@@ -1,5 +1,5 @@
 import * as z from 'zod'
-import { NewPlanetSchema, PlanetSchema, UpdatePlanetSchema } from '../schemas/planet'
+import { NewPlanetSchema, PlanetSchema, UpdatePlanetSchema } from './schemas/planet'
 import { oc } from '@orpc/contract'
 
 export const listPlanets = oc
