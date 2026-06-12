@@ -1,6 +1,7 @@
 import { Controller } from '@nestjs/common'
 import { Implement, implement, ORPCError } from '@orpc/nest'
-import { contract } from 'src/contract'
+import { contract } from '@orpc-project/contract'
+
 import { PlanetService } from './planet.service'
 
 @Controller()

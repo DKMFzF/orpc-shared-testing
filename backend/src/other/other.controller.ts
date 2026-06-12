@@ -1,6 +1,6 @@
 import { Controller } from '@nestjs/common'
 import { Implement, implement } from '@orpc/nest'
-import { contract } from 'src/contract'
+import { contract } from '@orpc-project/contract'
 
 const MAX_EVENTS = 5
 

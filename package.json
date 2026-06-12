@@ -1,0 +1,9 @@
+{
+    "name": "orpc_project",
+    "private": true,
+    "workspaces": [
+      "packages/*",
+      "backend",
+      "frontend"
+    ]
+  }

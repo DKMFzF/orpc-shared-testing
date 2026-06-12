@@ -1,5 +1,9 @@
-import { NewPlanet, Planet, UpdatePlanet } from 'src/schemas/planet'
-import { User } from 'src/schemas/user'
+import type {
+  NewPlanet,
+  Planet,
+  UpdatePlanet,
+  User,
+} from '@orpc-project/contract'
 
 const planets: Planet[] = [
   {

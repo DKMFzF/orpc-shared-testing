@@ -1,6 +1,7 @@
 import { me, signin, signup } from './auth'
 import { createPlanet, findPlanet, listPlanets, updatePlanet } from './planet'
 import { sse } from './sse'
+export * from './schemas'
 
 export const contract = {
   auth: {

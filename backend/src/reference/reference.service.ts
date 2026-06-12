@@ -1,9 +1,16 @@
 import { OpenAPIGenerator } from '@orpc/openapi'
 import { ZodToJsonSchemaConverter } from '@orpc/zod/zod4'
-import { contract } from 'src/contract'
-import { CredentialSchema, TokenSchema } from 'src/schemas/auth'
-import { NewPlanetSchema, PlanetSchema, UpdatePlanetSchema } from 'src/schemas/planet'
-import { NewUserSchema, UserSchema } from 'src/schemas/user'
+
+import {
+  contract,
+  CredentialSchema,
+  TokenSchema,
+  NewPlanetSchema,
+  PlanetSchema,
+  UpdatePlanetSchema,
+  NewUserSchema,
+  UserSchema,
+} from '@orpc-project/contract';
 
 export class ReferenceService {
   private readonly openapiGenerator = new OpenAPIGenerator({
